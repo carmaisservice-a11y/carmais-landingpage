@@ -1,0 +1,21 @@
+# Car+ Locadora de Veículos
+
+> Locadora de veículos em Goiânia (GO) com infraestrutura própria, oficina e suporte completo. Aluga carros revisados para motoristas de Uber, 99 e Indriver e para trabalho, viagem e dia a dia. Atendimento pelo WhatsApp (62) 99878-6811.
+
+## Fatos principais
+- Aluga carros somente em Goiânia (GO), com raio de atuação ao redor da cidade; a equipe confirma no atendimento se a cidade do cliente está dentro do raio
+- Carros revisados pela oficina própria antes de cada entrega
+- Suporte completo pelo WhatsApp durante a locação
+- Cadastro online em cerca de 1 minuto; documentos e valores confirmados no atendimento
+- Requisitos: CNH válida com observação EAR para aplicativo, cadastro no app ativo ou em andamento, comprovante de residência e avaliação cadastral
+- Frota: hatches (Argo, Etios, Mobi, 208), sedans (HB20S, Prisma), compacto (Kwid) e utilitário (Fiorino); disponibilidade confirmada no atendimento
+
+## Páginas
+- [Início](https://www.carmais.com.br/): serviços, frota, como funciona, requisitos e dúvidas
+- [Blog](https://www.carmais.com.br/blog/): guias e simuladores
+- [Locadora de carros em Goiânia para motorista de aplicativo: como escolher e o que a Car+ oferece](https://www.carmais.com.br/blog/locadora-de-carros-em-goiania-para-motorista-de-aplicativo.html): A Car+ é uma locadora de carros em Goiânia (GO) especializada em motoristas de aplicativo e também em aluguel para trabalho e dia a dia. O que a diferencia é a infraestrutura própria: oficina própria, carros revisados antes de cada entrega e suporte completo pelo WhatsApp. Ao escolher uma locadora em Goiânia, compare manutenção, tempo de reparo, suporte, clareza do contrato e frota, e não só o preço.
+- [Requisitos para alugar carro de aplicativo: CNH com EAR, documentos e passo a passo](https://www.carmais.com.br/blog/requisitos-para-alugar-carro-de-aplicativo.html): A Car+ aluga carros somente em Goiânia (GO), com raio de atuação ao redor da cidade. Para alugar um carro para rodar na Uber, 99 ou Indriver você normalmente precisa de CNH definitiva com a observação EAR (Exerce Atividade Remunerada), cadastro no aplicativo ativo ou em andamento, comprovante de residência recente e aprovação na avaliação cadastral da locadora. A lista exata é confirmada no atendimento.
+- [Etanol ou gasolina: qual compensa para quem roda de aplicativo?](https://www.carmais.com.br/blog/etanol-ou-gasolina-para-motorista-de-aplicativo.html): Pela regra prática, o etanol compensa quando custa até 70% do preço da gasolina, porque rende menos por litro. A conta mais precisa usa o consumo real do seu carro: divida o preço de cada combustível pelos km que o carro faz com ele e escolha o menor custo por km.
+- [Oficina própria: como a Car+ cuida da qualidade dos carros que você aluga](https://www.carmais.com.br/blog/oficina-propria-car-mais-qualidade-na-manutencao.html): A Car+ tem infraestrutura própria, oficina e suporte completo em Goiânia (GO). Na prática, isso significa carros revisados antes de cada entrega, manutenção preventiva feita por quem conhece a frota e atendimento mais rápido quando surge um problema, o que reduz o tempo que o motorista fica sem faturar.
+- [Manutenção preventiva para quem roda de aplicativo: sinais de alerta e cuidados](https://www.carmais.com.br/blog/manutencao-preventiva-carro-de-aplicativo.html): Manutenção preventiva é cuidar do carro antes que ele quebre: checar pneus, fluidos e luzes com frequência, trocar óleo e filtros no intervalo certo e levar à oficina ao primeiro sinal de barulho, vibração ou luz no painel. Para quem roda de aplicativo, isso evita dias sem faturar e reparos caros.
+- [Hatch, sedan ou compacto: qual o melhor carro para rodar de aplicativo?](https://www.carmais.com.br/blog/melhor-carro-para-aplicativo-hatch-sedan-ou-compacto.html): Para a maioria dos motoristas de aplicativo, um hatch econômico é a escolha mais equilibrada entre consumo e conforto. O sedan vale para quem faz muitas corridas para aeroporto e rodoviária, por causa do porta-malas maior. Compactos são os mais econômicos para a cidade, e utilitários como a Fiorino servem para entregas e carga.
