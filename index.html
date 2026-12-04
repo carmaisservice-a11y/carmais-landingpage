@@ -131,9 +131,9 @@ nav a{text-decoration:none;opacity:.9}nav a:hover{opacity:1;color:var(--or)}
 /* tiles */
 .tiles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .tile{position:relative;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:#161618;border:1px solid #2A2A2C}
-.tile>img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
-.tile.a>img{object-position:50% 45%;filter:saturate(.9) contrast(1.05)}
-.tile.b>img{object-position:60% 40%;filter:saturate(.85) contrast(1.05)}
+.tile>img{display:block;width:100%;aspect-ratio:1/1;height:auto;object-fit:cover}
+.tile.a>img{object-position:50% 0%;filter:saturate(.9) contrast(1.05)}
+.tile.b>img{object-position:50% 30%;filter:saturate(.85) contrast(1.05)}
 .tile .bd{position:relative;padding:24px 26px 28px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
 .tile h3{font-size:clamp(24px,2.4vw,30px);line-height:1.02;text-transform:uppercase;font-weight:800}
 .tile p{color:#C9C9C9;font-weight:300;margin:10px 0 18px;max-width:26em}
