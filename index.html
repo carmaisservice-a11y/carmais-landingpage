@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Car+ Locadora de Veículos em Goiânia | Carro para Uber, 99 e Indriver</title>
 <meta name="description" content="Car+ Locadora de Veículos em Goiânia (GO): carros revisados para motoristas de Uber, 99 e Indriver e aluguel de carros. Locação somente em Goiânia, com raio de atuação ao redor da cidade. Cadastro em 1 minuto.">
-<link rel="canonical" href="https://www.carmais.com.br/">
+<link rel="canonical" href="https://carmaislocadora.com.br/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"AutoRental","name":"Car+ Locadora de Veículos","alternateName":"Car Mais","telephone":"+55-62-99878-6811","url":"https://www.carmais.com.br/","sameAs":["https://www.instagram.com/carmais_locadora/"],"description":"Locação de carros revisados para motoristas de aplicativo e aluguel de carros, somente em Goiânia (GO), com raio de atuação ao redor da cidade.","address":{"@type":"PostalAddress","addressLocality":"Goiânia","addressRegion":"GO","addressCountry":"BR"},"areaServed":[{"@type":"City","name":"Goiânia"},{"@type":"AdministrativeArea","name":"Raio de atuação ao redor de Goiânia, GO"}]}
+{"@context":"https://schema.org","@type":"AutoRental","name":"Car+ Locadora de Veículos","alternateName":"Car Mais","telephone":"+55-62-99878-6811","url":"https://carmaislocadora.com.br/","sameAs":["https://www.instagram.com/carmais_locadora/"],"description":"Locação de carros revisados para motoristas de aplicativo e aluguel de carros, somente em Goiânia (GO), com raio de atuação ao redor da cidade.","address":{"@type":"PostalAddress","addressLocality":"Goiânia","addressRegion":"GO","addressCountry":"BR"},"areaServed":[{"@type":"City","name":"Goiânia"},{"@type":"AdministrativeArea","name":"Raio de atuação ao redor de Goiânia, GO"}]}
 </script>
 <!--
   AO PUBLICAR NO DOMÍNIO, ative aqui:
@@ -121,15 +121,15 @@ nav a{text-decoration:none;opacity:.9}nav a:hover{opacity:1;color:var(--or)}
 .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(242,106,27,.4),transparent 45%),linear-gradient(0deg,rgba(14,14,15,.85),transparent 50%)}
 .shot span{position:absolute;left:22px;bottom:20px;z-index:1;font:800 22px/1.1 Montserrat,Arial,sans-serif;text-transform:uppercase}
 /* tiles */
-.tiles{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}
-.tile{position:relative;min-height:420px;border-radius:16px;overflow:hidden;display:flex;align-items:flex-end;background:#000}
-.tile>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tile.a>img{filter:sepia(.55) saturate(1.7) hue-rotate(-12deg) brightness(.6) contrast(1.15)}
-.tile.b>img{filter:saturate(.6) brightness(.55) contrast(1.2)}
-.tile::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,14,15,.92),rgba(14,14,15,.1) 65%)}
-.tile .bd{position:relative;padding:30px}
-.tile h3{font-size:clamp(26px,2.6vw,34px);line-height:1;text-transform:uppercase;font-weight:800}
-.tile p{color:#DADADA;font-weight:300;margin:10px 0 18px;max-width:24em}
+.tiles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.tile{position:relative;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:#161618;border:1px solid #2A2A2C}
+.tile>img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+.tile.a>img{object-position:50% 45%;filter:saturate(.9) contrast(1.05)}
+.tile.b>img{object-position:60% 40%;filter:saturate(.85) contrast(1.05)}
+.tile .bd{position:relative;padding:24px 26px 28px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.tile h3{font-size:clamp(24px,2.4vw,30px);line-height:1.02;text-transform:uppercase;font-weight:800}
+.tile p{color:#C9C9C9;font-weight:300;margin:10px 0 18px;max-width:26em}
+.tile .btn{margin-top:auto}
 /* req + faq */
 .coal{background:var(--coal)}
 .two{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px}
@@ -203,7 +203,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 @media(prefers-reduced-motion:reduce){.car img{transition:none}}
 @media(max-width:1020px){nav{display:none}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.st{padding:16px}.st:nth-child(3){border-right:0}.st:nth-child(-n+3){border-bottom:1px solid rgba(255,255,255,.18)}.cars{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:820px){.tech{grid-template-columns:1fr}.pin{display:none}.pins{display:grid}.how,.two{grid-template-columns:1fr;gap:36px}.tiles{grid-template-columns:1fr}.cards{grid-auto-columns:calc((100% - 16px)/2)}.shot{aspect-ratio:16/10}}
-@media(max-width:600px){.bar img{height:32px}.bar .btn{padding:0 16px;font-size:14px}.hero .in{padding-block:120px 44px}.stats{grid-template-columns:1fr 1fr;margin-top:32px}.st{border-right:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18);padding:14px}.st:nth-child(3){border-right:1px solid rgba(255,255,255,.18)}.st:nth-child(2n){border-right:0}.st:last-child{grid-column:1/-1;border-bottom:0}.req,.fgrid{grid-template-columns:1fr}.cards{grid-auto-columns:82%}.tile{min-height:360px}}
+@media(max-width:600px){.bar img{height:32px}.bar .btn{padding:0 16px;font-size:14px}.hero .in{padding-block:120px 44px}.stats{grid-template-columns:1fr 1fr;margin-top:32px}.st{border-right:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18);padding:14px}.st:nth-child(3){border-right:1px solid rgba(255,255,255,.18)}.st:nth-child(2n){border-right:0}.st:last-child{grid-column:1/-1;border-bottom:0}.req,.fgrid{grid-template-columns:1fr}.cards{grid-auto-columns:82%}}
 </style>
 </head>
 <body>
@@ -297,8 +297,8 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 </div></section>
 
 <section class="pad" style="padding-bottom:clamp(56px,6vw,96px)"><div class="in tiles">
-<div class="tile a"><img src="fotos/aluguel.webp" alt="" loading="lazy" width="440" height="440"><div class="bd"><span class="k" style="color:#E6E6E6">Aluguel de carros</span><h3>Viagem, trabalho<br>e dia a dia.</h3><p>Escolha as datas e consulte a disponibilidade direto com a equipe.</p><a class="btn wh go-alu" href="https://wa.me/5562998786811" target="_blank" rel="noopener">Consultar datas <svg><use href="#arr"/></svg></a></div></div>
-<div class="tile b"><img src="fotos/cat-aplicativo.webp" alt="" loading="lazy" width="300" height="400"><div class="bd"><span class="k" style="color:#E6E6E6">Motorista de app</span><h3>Seu carro<br>de trabalho.</h3><p>Uber, 99 e Indriver com suporte no WhatsApp.</p><button class="btn wh" data-open data-cat="Aplicativo">Quero rodar <svg><use href="#arr"/></svg></button></div></div>
+<div class="tile a"><img src="fotos/aluguel.webp" alt="" loading="lazy" width="440" height="440"><div class="bd"><span class="k">Aluguel de carros</span><h3>Viagem, trabalho<br>e dia a dia.</h3><p>Escolha as datas e consulte a disponibilidade direto com a equipe.</p><a class="btn wh go-alu" href="https://wa.me/5562998786811" target="_blank" rel="noopener">Consultar datas <svg><use href="#arr"/></svg></a></div></div>
+<div class="tile b"><img src="fotos/cat-aplicativo.webp" alt="" loading="lazy" width="300" height="400"><div class="bd"><span class="k">Motorista de app</span><h3>Seu carro<br>de trabalho.</h3><p>Uber, 99 e Indriver com suporte no WhatsApp.</p><button class="btn wh" data-open data-cat="Aplicativo">Quero rodar <svg><use href="#arr"/></svg></button></div></div>
 </div></section>
 
 <section class="coal band pad" id="requisitos"><div class="in two">

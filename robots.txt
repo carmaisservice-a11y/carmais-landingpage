@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://www.carmais.com.br/sitemap.xml
+Sitemap: https://carmaislocadora.com.br/sitemap.xml
